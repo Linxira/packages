@@ -1,7 +1,7 @@
 # Maintainer: Linxira OS <admin@linxira.org>
 
 pkgname=linxira-gaming-manager
-pkgver=0.3.2
+pkgver=0.4.0
 pkgrel=1
 pkgdesc='User-level game library and compatibility manager for Linxira OS'
 arch=('any')
@@ -22,9 +22,9 @@ optdepends=(
   'winetricks: reviewed Wine prefix operations'
 )
 
-_commit=e5b22c578884de77a4d671581ccdc89ec4ef9729
+_commit=7b105462aa6fd7f41b9ac115b820d91f407ad930
 source=("$pkgname-$_commit.tar.gz::https://codeload.github.com/Linxira/$pkgname/tar.gz/$_commit")
-sha256sums=('d201ceec13cecdc303ada5be9819ddb51b7ffefb148d2aa21f68d188d6b96c5e')
+sha256sums=('e6781f376132062b52969e1f83b6ccd2c3c18f1ba8d67b1ef6b2108896e6d26d')
 
 build() {
   cd "$srcdir/$pkgname-$_commit"
