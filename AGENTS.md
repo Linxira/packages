@@ -1,7 +1,7 @@
 # packages · Agent 开发规范
 
 > **档位:S(治理与发布核心)**
-> 本仓职责:Linxira OS 官方 Arch 软件包定义(PKGBUILD)与仓库发布流水线。
+> 本仓职责:Linxira 官方 Arch 软件包定义(PKGBUILD)与仓库发布流水线。
 > **本仓已有中文 AI 操作规范 [`docs/AGENT-GUIDELINES.md`](docs/AGENT-GUIDELINES.md) —— 更新包、CI 排查、提交与批量更新的具体流程一律以它为准;本文件只补充职责、边界、目录与校验概览,不重复其内容。**
 > 通用条款一律见工作区总纲 `f:\Linxira-OS\AGENTS.md` 与发布规范 `linxira-os/docs/RELEASE_STANDARD.md`。
 > 冲突时以本文件为准。

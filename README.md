@@ -1,7 +1,7 @@
-# Linxira OS Packages
+# Linxira Packages
 
 Official Arch Linux package definitions and repository publishing workflow for
-Linxira OS.
+Linxira.
 
 Maintainer recovery, workstation rebuild, and release handoff instructions are
 in [`docs/MAINTAINER_HANDOFF.md`](docs/MAINTAINER_HANDOFF.md).
