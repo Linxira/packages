@@ -4,7 +4,7 @@
 # sync-upstream 依据 source 目标名在 SHA256SUMS.txt 中匹配校验和。
 
 pkgname=linxira-zeta-c-bin
-pkgver=1.5.48
+pkgver=1.5.49
 pkgrel=1
 pkgdesc='Zeta coding agent CLI (zeta-c) — upstream release binary'
 arch=('x86_64')
@@ -17,8 +17,8 @@ source=("zeta-cli-linux-x64::https://github.com/Linxira/linxira-zeta/releases/do
 "LICENSE::https://github.com/Linxira/linxira-zeta/releases/download/v${pkgver}/LICENSE"
 )
 # assets 模式: sha256 由 scripts/sync-upstream.py 从上游 SHA256SUMS.txt 自动回填
-sha256sums=('56b86b6962dba95af76187b537ee306ad37fb07a2f34d6efac43d338db2b5b43'
-'6fb7a5b7454a988650145069544a36d17aa67a47021b8edd01e3f71d6f1ee5e0'
+sha256sums=('f4aa35143fbf04b7aa15149df155b90b167ba23ff31ad8ae56effc8618498134'
+'8e9ce3298cca3852c3e669671e5cb60a1e11d71037617d302180b33f8e373539'
 )
 
 check() {
